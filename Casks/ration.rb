@@ -1,6 +1,6 @@
 cask "ration" do
-  version "0.1.0,20261216200817"
-  sha256 "c53bc03b193abffc3c3994a454e0145467849b17eead2f14eee3b3e72af35b4c"
+  version "0.1.0,20261216221652"
+  sha256 "af1ece5d9395c69f0ca3ef508438e02f674b6b2f43fcd5b58f29babd98b2b4bd"
 
   url "https://gabrieljeffrey.com/ration/releases/Ration-#{version.csv.first}-#{version.csv.second}.zip"
   name "Ration"
